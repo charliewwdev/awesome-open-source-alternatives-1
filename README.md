@@ -24,6 +24,7 @@ A curated directory of open-source projects that replace paid and proprietary so
 
 ## AI & Machine Learning
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway and token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing. ([Read more](/details/ai-panel.md)) `Open Source` `Self-Hosted` `AI-Powered`
 - [Aider](https://aider.chat/) - Terminal pair-programming tool that edits files in a Git repository using language models. ([Read more](/details/aider.md)) `Open Source` `Self-Hosted` `AI-Powered`
 - [Aim](https://aimstack.io) - Experiment tracker with a UI for comparing machine learning runs and metrics. ([Read more](/details/aim.md)) `Open Source` `Self-Hosted` `AI-Powered` `MLOps`
 - [AnythingLLM](https://anythingllm.com) - Desktop and server app that chats with your documents using any language model and a built-in vector store. ([Read more](/details/anythingllm.md)) `Open Source` `Self-Hosted` `AI-Powered` `Chat Interface`
